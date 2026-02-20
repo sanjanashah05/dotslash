@@ -7,5 +7,5 @@ numpy
 pandas
 scipy
 computer-vision
-Flask==2.3.2
+Flask==3.1.3
 google-generativeai==0.1.0
